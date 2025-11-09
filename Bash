@@ -1,0 +1,10 @@
+# klonovanie repozitára (ak si ho ešte neklonoval)
+git clone https://github.com/uzivatel/nazov-repo.git
+cd nazov-repo
+
+# vytvorenie vetvy main a inicializácia
+git checkout -b main
+echo "# Moj repozitar" > README.md
+git add README.md
+git commit -m "Initial commit"
+git push -u origin main
